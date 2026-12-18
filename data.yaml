@@ -1,0 +1,28 @@
+%%writefile dataset/data.yaml
+path: /content/dataset
+train: images/train
+val: images/val
+names:
+  0: pen
+  1: duster
+  2: scissors
+  3: staplerpins
+  4: plasticbox
+  5: purse
+  6: keyboard
+  7: compass
+  8: mouse
+  9: calendar
+  10: paintbox
+  11: remote
+  12: oil bottle
+  13: nasal spray
+  14: airpods
+  15: Volini spray
+  16: stapler
+  17: tiger balm
+  18: water bottle
+  19: highlighter
+  20: coaster
+  21: wallet
+  22: cellotape
